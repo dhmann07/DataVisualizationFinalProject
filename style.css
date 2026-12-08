@@ -1,0 +1,354 @@
+
+/* GENERAL PAGE STYLING */
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #f5f5f2;
+    color: #252525;
+    line-height: 1.7;
+}
+
+
+/* HEADER */
+
+header {
+    background: #193448;
+    color: white;
+    padding: 100px 20px;
+    text-align: center;
+}
+
+.subtitle {
+    font-size: 12px;
+    letter-spacing: 3px;
+    color: #b6cbd5;
+    font-weight: bold;
+}
+
+header h1 {
+    font-size: 50px;
+    margin: 15px 0;
+    letter-spacing: -1px;
+}
+
+.description {
+    max-width: 650px;
+    margin: auto;
+    color: #d5e0e5;
+    font-size: 18px;
+}
+
+
+/* MAIN CONTENT */
+
+main {
+    max-width: 1100px;
+    margin: 65px auto;
+    padding: 0 30px;
+}
+
+section {
+    margin-bottom: 85px;
+}
+
+h2 {
+    font-size: 29px;
+    color: #193448;
+    border-bottom: 1px solid #d5d5d0;
+    padding-bottom: 12px;
+    margin-bottom: 20px;
+}
+
+h3 {
+    color: #193448;
+}
+
+
+/* SECTION LABELS */
+
+.section-label {
+    font-size: 12px;
+    font-weight: bold;
+    letter-spacing: 2px;
+    color: #9a7b43;
+    margin-bottom: 10px;
+}
+
+
+/* INTRODUCTION AND METHODOLOGY */
+
+.introduction,
+.methodology,
+.conclusion,
+.sources {
+    max-width: 850px;
+}
+
+.introduction p,
+.methodology p,
+.conclusion p,
+.sources p {
+    font-size: 16px;
+    line-height: 1.9;
+    color: #454545;
+}
+
+.methodology h3 {
+    margin-top: 30px;
+}
+
+
+/* RESEARCH QUESTION */
+
+.research-question {
+    background: #e9eceb;
+    border-left: 4px solid #9a7b43;
+    padding: 25px 30px;
+    margin-top: 40px;
+}
+
+.research-question h3 {
+    font-size: 22px;
+    line-height: 1.5;
+}
+
+
+/* TABLEAU VISUALIZATIONS */
+
+.visualization {
+    margin-bottom: 100px;
+}
+
+.visualization p {
+    line-height: 1.8;
+}
+
+.tableau-container {
+    width: 100%;
+    margin-top: 30px;
+    background: white;
+    border: 1px solid #deded9;
+    border-radius: 6px;
+    overflow: hidden;
+}
+
+.tableau-container iframe {
+    display: block;
+    width: 100%;
+    height: 750px;
+    border: none;
+}
+
+
+/* FOOTER */
+
+footer {
+    background: #193448;
+    color: white;
+    text-align: center;
+    padding: 30px;
+}
+
+footer p {
+    margin: 5px;
+}
+
+
+/* MOBILE RESPONSIVENESS */
+
+@media (max-width: 700px) {
+
+    header {
+        padding: 70px 20px;
+    }
+
+    header h1 {
+        font-size: 36px;
+    }
+
+    main {
+        padding: 0 18px;
+    }
+
+    h2 {
+        font-size: 24px;
+    }
+
+    .research-question {
+        padding: 20px;
+    }
+
+    .tableau-container iframe {
+        height: 600px;
+    }
+
+}
+
+/* NAVIGATION BAR */
+
+.navbar {
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 8px;
+
+    background: #ffffff;
+    border-bottom: 1px solid #deded9;
+    padding: 14px 20px;
+
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.04);
+}
+
+.navbar a {
+    text-decoration: none;
+    color: #193448;
+    font-size: 13px;
+    font-weight: bold;
+
+    padding: 8px 12px;
+    border-radius: 4px;
+
+    transition: background 0.2s, color 0.2s;
+}
+
+.navbar a:hover {
+    background: #193448;
+    color: white;
+}
+
+
+/* KEEP SECTION HEADINGS VISIBLE WHEN NAVIGATING */
+
+section[id] {
+    scroll-margin-top: 90px;
+}
+
+
+/* MOBILE NAVIGATION */
+
+@media (max-width: 700px) {
+
+    .navbar {
+        gap: 4px;
+        padding: 10px;
+    }
+
+    .navbar a {
+        font-size: 11px;
+        padding: 7px 8px;
+    }
+
+}
+
+/* FIGURE CAPTIONS */
+
+.figure-caption {
+    font-size: 13px;
+    color: #777777;
+    font-style: italic;
+    border-left: 2px solid #9a7b43;
+    padding-left: 14px;
+    margin-top: 15px;
+    line-height: 1.7;
+}
+
+/* VISUALIZATION INTRODUCTIONS */
+
+.visualization > p:not(.section-label):not(.figure-caption) {
+    max-width: 900px;
+    color: #454545;
+    line-height: 1.9;
+}
+
+/* SPACE BETWEEN FIGURES */
+
+.visualization {
+    padding-bottom: 35px;
+    border-bottom: 1px solid #deded9;
+}
+
+/* KEY TAKEAWAY */
+
+.key-takeaway {
+    background: #193448;
+    color: white;
+    padding: 45px;
+    margin: 70px 0;
+    border-radius: 5px;
+}
+
+.key-takeaway h2 {
+    color: white;
+    border-bottom: 1px solid #526b7a;
+    font-size: 28px;
+}
+
+.key-takeaway p:not(.section-label) {
+    color: #e0e7eb;
+    font-size: 16px;
+    line-height: 1.9;
+}
+
+.key-takeaway .section-label {
+    color: #d6b979;
+}
+
+/* ADDITIONAL FINISHING TOUCHES */
+
+/* Smooth navigation */
+html {
+    scroll-behavior: smooth;
+}
+
+/* Keep section headings consistent */
+.methodology h3,
+.sources h3 {
+    margin-top: 28px;
+    margin-bottom: 10px;
+}
+
+/* Improve source list spacing */
+.sources ul {
+    padding-left: 24px;
+    line-height: 1.8;
+}
+
+.sources li {
+    margin-bottom: 8px;
+}
+
+/* Make source links readable */
+.sources a,
+footer a {
+    color: inherit;
+    text-decoration: underline;
+    text-underline-offset: 3px;
+}
+
+/* Keep embedded Tableau charts responsive */
+.tableau-container {
+    width: 100%;
+    overflow: hidden;
+}
+
+.tableau-container iframe {
+    display: block;
+    width: 100%;
+    max-width: 100%;
+    border: none;
+}
+
+/* Make navigation work with sticky headers */
+section {
+    scroll-margin-top: 90px;
+}
